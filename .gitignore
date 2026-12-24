@@ -1,0 +1,12 @@
+/data/
+/runs/
+*.pth
+*.h5
+*.hdf5
+*.npy
+*.mat
+__pycache__/
+*.pyc
+.pytest_cache/
+.vscode/
+/logs/
